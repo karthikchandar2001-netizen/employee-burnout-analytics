@@ -1,1 +1,140 @@
-# employee-burnout-analytics
+# Employee Burnout and Work-Life Balance Analytics App
+
+A beginner-friendly Python portfolio project that loads, cleans, analyses, and visualises a **public open-licence workplace survey** using `pandas`, `scipy`, `plotly`, and `Streamlit`.
+
+> **Important honesty note:** This project uses a **public open-licence dataset of Spanish university employees** (not IT professionals and **not** my own survey). Because the dataset has no remote/hybrid column and no direct work-life balance score, the app adapts to the columns that actually exist — comparing job type, contract status, seniority, and sex, and examining **workload fit** alongside technostress, perceived stress, burnout measures, distress, resilience, and job satisfaction.
+
+---
+
+## The Problem
+
+Digital tools make knowledge work flexible, but constant notifications, high workload, and stress can wear people down. This project turns a raw, semicolon-delimited survey file (212 columns with European comma decimals) into a clean 15-column dataset and an interactive web dashboard so anyone can explore which workplace factors tend to move together with stress and burnout measures.
+
+---
+
+## Dataset, Source & Licence
+
+- **Title:** *Dataset. Psychosocial and Occupational Predictors of Health Among Spanish University Employees: The Role of Job Type, Contract Status, and Seniority*
+- **Authors:** Ángela Asensio-Martínez, Alejandra Aguilar-Latorre, Barbara Masluk, Sandra León-Herrera, Raquel Sánchez Recio, and Bárbara Oliván-Blázquez (2025/2026)
+- **Source:** Zenodo — [https://doi.org/10.5281/zenodo.17662702](https://doi.org/10.5281/zenodo.17662702) (`dataset_health_employees.csv`, saved locally as `data/survey.csv`)
+- **Licence:** **Creative Commons Attribution 4.0 International (CC BY 4.0)** — free to use and adapt with attribution.
+- **Size:** **458** respondents (academic & research staff and administrative & service staff at the University of Zaragoza, Spain).
+- **Privacy:** Anonymised numeric IDs and coded scores only — zero names, emails, or phone numbers.
+- **Column Reference:** See [`data/DATA_DICTIONARY.md`](data/DATA_DICTIONARY.md).
+
+---
+
+## What Each Scale Means (Plain English)
+
+| Scale (Column Name) | Simple Explanation | Direction |
+|---|---|---|
+| **Technostress** (`technostress_score`, 0–6) | Stress caused by using work technology (fatigue, anxiety, skepticism, low confidence). | Higher = **worse** |
+| **Perceived Stress — PSS-10** (`perceived_stress_score`, 0–40) | How unpredictable, overloaded, or hard to control life felt recently. | Higher = **worse** |
+| **Burnout: Exhaustion — MBI-GS** (`burnout_exhaustion`, 0–6) | Feeling emotionally drained and worn out by work. | Higher = **worse** |
+| **Burnout: Cynicism — MBI-GS** (`burnout_cynicism`, 0–6) | Feeling detached, indifferent, or negative toward work. | Higher = **worse** |
+| **Psychological Distress — GHQ-12** (`distress_score`, 0–36) | Short-term emotional strain and general mental well-being issues. | Higher = **worse** |
+| **Workload Fit — AWLS** (`workload_fit_score`, 3–15) | How manageable the workload feels *(assumed direction — see note below)*. | Higher = **better** |
+| **Resilience — CD-RISC-10** (`resilience_score`, 0–40) | Ability to bounce back and stay steady during stressful moments. | Higher = **better** |
+| **Job Satisfaction — SL** (`job_satisfaction_score`, 15–105) | Overall satisfaction with pay, work conditions, autonomy, and meaning. | Higher = **better** |
+
+### Verified vs. Assumed Labels
+
+The Zenodo record does **not** include a separate codebook PDF. Here is what was verified vs. assumed:
+
+- **Verified** against exact sample counts/percentages in the matching published paper (Asensio-Martínez et al., 2026, *PLOS ONE*):
+  - `sex`: `1` = Female (240), `2` = Male (218)
+  - `job_type`: `1` = Academic & Research (258), `2` = Administrative & Service (200)
+  - `contract_status`: `1` = Permanent (271), `2` = Temporary / Other (187)
+  - `seniority_group`: `1` = Under 12 years (182, 39.7%), `2` = 12+ years (276, 60.3% — matches the paper's 60.3% figure)
+- **Assumed** (not confirmed by an attached codebook PDF):
+  - Raw `Antigüedad` sub-codes `1–4` (below 12 years): counts are 25, 48, 55, and 54; exact year boundaries between those four brackets are **unverified**.
+  - `workload_fit_score` (`AWLS_sobrecarga`): assumed higher = *more manageable workload* based on Areas of Worklife Survey (AWS) scoring convention and its negative correlation with exhaustion (*r* = −0.558).
+  - `burnout_high_flag` (`MBI_GS_Total_corregida`): treated as `1` = scored high on burnout measures, `0` = did not score high (exact scoring cutoff formula not attached on Zenodo).
+  - Raw sub-codes `2–4` inside `Contrato` are grouped simply as `Temporary / Other`.
+
+---
+
+## Project Structure
+
+```text
+employee-burnout-analytics/
+├── data/
+│   ├── survey.csv              # Raw public CC BY 4.0 dataset (458 rows, 212 cols)
+│   ├── cleaned_survey.csv      # Cleaned dataset generated by src/clean.py (458 rows, 15 cols)
+│   └── DATA_DICTIONARY.md      # Plain-English guide, source, licence, and assumptions
+├── src/
+│   ├── __init__.py             # Marks src as a Python package
+│   ├── clean.py                # Selects 15 columns, parses comma decimals, drops dupes/NaNs
+│   └── analyse.py              # Summary stats, correlations, group comparisons, regression
+├── tests/
+│   └── test_clean.py           # 5 pytest unit tests for cleaning functions
+├── app.py                      # Streamlit web app (filters, 5 charts, findings, CSV export)
+├── requirements.txt            # Pinned Python dependencies
+├── .gitignore                  # Excludes .venv, caches, secrets, and personal data
+└── README.md                   # This file
+```
+
+---
+
+## How to Run (Windows PowerShell)
+
+```powershell
+# 1. Go to the project folder
+cd C:\Users\karth\.gemini\antigravity\scratch\employee-burnout-analytics
+
+# 2. (Only if creating a fresh environment) create and activate a virtual environment
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+
+# 3. Clean the raw CSV and create data/cleaned_survey.csv
+python -m src.clean
+
+# 4. Run the text analysis report in the terminal
+python -m src.analyse
+
+# 5. Run the automated cleaning tests
+pytest -v
+
+# 6. Start the Streamlit web app
+streamlit run app.py
+```
+
+---
+
+## Screenshots
+
+*To keep this README honest, no placeholder images are included. After running `streamlit run app.py` locally, take screenshots of your dashboard (filters, charts, regression box) and save them in a `docs/` folder to embed here.*
+
+---
+
+## Key Findings (Full Dataset, *n* = 458)
+
+1. **25.1% scored high on burnout measures** (115 of 458 respondents). This is a self-reported survey threshold — **not** a medical diagnosis.
+2. **Perceived stress strongly tracks burnout exhaustion** (*r* = **0.703**). In a simple straight-line regression, every **+1 point** in perceived stress corresponds to **+0.156 points** higher burnout exhaustion on average. **R-squared is 0.494 (49.4%)**, meaning perceived stress alone explains about half of the ups and downs in exhaustion; the other 50.6% comes from other factors.
+3. **Technostress moderately tracks burnout exhaustion** (*r* = **0.452**), and **workload fit** moves in the opposite direction (*r* = **−0.558**) — employees who rate their workload as more manageable also tend to report less exhaustion.
+4. **Academic & research staff vs. administrative & service staff:** Academic & research staff (*n* = 258) averaged higher exhaustion (`2.78` vs. `2.14`), higher technostress (`3.26` vs. `2.97`), lower workload fit (`7.47` vs. `10.07`), and a higher share scoring high on burnout measures (`27.5%` vs. `22.0%`).
+5. **Permanent vs. temporary/other staff:** Permanent staff (*n* = 271) averaged slightly higher technostress (`3.31` vs. `2.89`), distress (`13.46` vs. `12.29`), and share scoring high on burnout measures (`27.7%` vs. `21.4%`), though causal reasons cannot be determined from this survey.
+
+> **Reminder:** **Correlation does not prove causation.** Just because two scores move together does not prove one causes the other.
+
+---
+
+## Limitations
+
+- **Population:** Respondents are **Spanish university employees**, not IT professionals and not a global workforce. Results may not generalize to tech companies or other countries.
+- **Cross-sectional design:** The survey is a single snapshot in time, so it cannot show whether stress causes burnout or whether trends changed over time.
+- **Correlation is not causation:** Unmeasured factors (like personal life events, manager support, or health) could influence both stress and burnout scores.
+- **No remote/hybrid or direct work-life balance column:** The raw file does not measure remote, hybrid, or onsite arrangements, so the app compares the real columns that exist.
+- **Self-reported survey scales (not medical diagnoses):** Burnout flags indicate someone **"scored high on burnout measures"**, never a clinical diagnosis.
+- **Missing official codebook PDF:** Some label details (such as exact year boundaries for raw `Antigüedad` sub-codes 1–4) are clearly noted as unverified assumptions above.
+
+---
+
+## What I Learned
+
+- **Real CSV files can be messy in surprising ways:** This file used semicolons (`;`) instead of commas, European decimal commas (`2,75`), and Spanish column names.
+- **Structural missingness matters:** Nearly half the dataset was missing `TIC_Uso` and `TIC_Aptitudinal`, but inspection showed almost all missing rows belonged to administrative staff — filling them with averages would have distorted the data.
+- **Check correlation signs before interpreting scores:** Seeing `AWLS_sobrecarga` correlate negatively with exhaustion (*r* = −0.558) prevented me from misreading higher scores as heavier overload.
+- **Keep code modular and tested:** Separating cleaning (`src/clean.py`), analysis (`src/analyse.py`), UI (`app.py`), and unit tests (`tests/test_clean.py`) made the project easy to debug and explain.
+- **Honest communication beats flashy claims:** Reporting verified vs. assumed labels, using non-medical wording, and explaining that correlation ≠ causation makes an analysis trustworthy.

@@ -1,0 +1,459 @@
+employee_id,sex,age,job_type,contract_status,seniority_group,technostress_score,perceived_stress_score,burnout_exhaustion,burnout_cynicism,burnout_high_flag,distress_score,workload_fit_score,resilience_score,job_satisfaction_score
+146,Female,45,Academic & Research,Permanent,Under 12 years,4,20,4.0,0.75,0,13,5,27,83
+136,Male,45,Academic & Research,Permanent,Under 12 years,6,20,0.8,1.75,0,11,7,27,84
+41,Male,34,Academic & Research,Permanent,Under 12 years,3,19,1.0,2.0,0,10,10,26,74
+103,Male,43,Academic & Research,Permanent,Under 12 years,6,16,2.2,2.5,1,9,12,30,39
+106,Female,43,Academic & Research,Permanent,Under 12 years,6,21,4.0,1.75,1,17,6,24,52
+126,Male,45,Academic & Research,Permanent,Under 12 years,4,22,5.0,5.25,1,12,5,27,50
+69,Male,38,Academic & Research,Permanent,Under 12 years,2,26,3.8,6.0,1,22,10,25,85
+9,Male,26,Academic & Research,Permanent,Under 12 years,1,24,2.6,3.0,1,16,10,27,62
+50,Female,36,Academic & Research,Permanent,Under 12 years,4,26,4.6,3.25,1,15,3,27,83
+66,Female,38,Academic & Research,Permanent,Under 12 years,0,15,3.2,4.0,1,11,6,21,46
+148,Female,46,Academic & Research,Permanent,Under 12 years,6,29,5.8,4.5,1,21,6,26,23
+33,Male,33,Academic & Research,Permanent,Under 12 years,6,8,1.0,0.75,0,12,9,36,103
+316,Male,55,Academic & Research,Permanent,Under 12 years,2,16,1.4,0.75,0,9,10,27,77
+91,Female,42,Academic & Research,Permanent,Under 12 years,4,3,1.2,1.0,0,9,8,34,81
+59,Male,37,Academic & Research,Permanent,Under 12 years,0,19,2.0,0.0,0,8,3,39,57
+113,Male,44,Academic & Research,Permanent,Under 12 years,0,12,1.4,0.25,0,11,12,29,100
+442,Male,63,Academic & Research,Permanent,Under 12 years,3,9,1.2,0.0,0,14,10,30,56
+133,Female,45,Academic & Research,Permanent,Under 12 years,1,10,3.0,0.5,0,10,5,34,84
+53,Female,36,Academic & Research,Permanent,Under 12 years,1,13,2.6,1.0,0,9,6,31,92
+236,Male,52,Academic & Research,Permanent,Under 12 years,6,18,1.2,1.5,0,13,7,30,66
+166,Female,47,Academic & Research,Permanent,Under 12 years,2,1,0.2,1.75,0,2,9,37,86
+60,Female,37,Academic & Research,Permanent,Under 12 years,6,19,4.6,3.25,0,12,7,23,85
+47,Male,35,Academic & Research,Permanent,Under 12 years,6,22,4.2,4.0,0,19,7,23,63
+135,Female,45,Academic & Research,Permanent,Under 12 years,6,23,3.8,4.5,0,24,7,30,76
+117,Male,44,Academic & Research,Permanent,Under 12 years,2,17,2.6,5.5,0,15,3,33,61
+193,Male,50,Administrative & Service,Permanent,Under 12 years,0,13,1.2,1.25,0,9,10,25,70
+68,Female,38,Administrative & Service,Permanent,Under 12 years,2,21,1.6,0.0,0,14,14,36,87
+157,Male,46,Administrative & Service,Permanent,Under 12 years,2,8,0.0,0.0,0,7,13,33,80
+52,Female,36,Administrative & Service,Permanent,Under 12 years,2,22,0.8,0.0,0,13,15,36,91
+230,Female,52,Administrative & Service,Permanent,Under 12 years,2,12,0.8,0.25,0,8,14,26,67
+58,Female,37,Administrative & Service,Permanent,Under 12 years,0,10,1.0,1.0,0,9,12,36,94
+73,Female,39,Administrative & Service,Permanent,Under 12 years,3,2,0.8,2.0,0,6,13,30,72
+67,Female,38,Administrative & Service,Permanent,Under 12 years,0,14,1.0,3.0,0,10,10,16,84
+298,Female,54,Administrative & Service,Permanent,Under 12 years,2,24,0.8,2.0,0,4,10,29,91
+159,Female,46,Administrative & Service,Permanent,Under 12 years,2,21,5.2,4.5,0,18,8,29,41
+51,Male,36,Academic & Research,Temporary / Other,Under 12 years,0,19,1.0,1.0,0,11,13,30,67
+263,Female,53,Academic & Research,Temporary / Other,Under 12 years,4,22,1.8,0.5,0,12,7,31,70
+12,Male,28,Academic & Research,Temporary / Other,Under 12 years,0,13,1.4,0.25,0,10,9,32,79
+299,Female,54,Academic & Research,Temporary / Other,Under 12 years,4,18,1.8,0.5,0,8,3,37,79
+18,Female,30,Academic & Research,Temporary / Other,Under 12 years,4,33,2.4,0.0,0,20,6,21,71
+32,Male,33,Academic & Research,Temporary / Other,Under 12 years,2,14,3.2,1.0,0,11,10,28,55
+131,Male,45,Academic & Research,Temporary / Other,Under 12 years,1,17,0.8,1.75,0,8,8,29,54
+7,Male,26,Academic & Research,Temporary / Other,Under 12 years,6,18,2.0,1.75,0,35,12,10,30
+192,Male,50,Academic & Research,Temporary / Other,Under 12 years,5,27,2.0,2.5,0,18,8,29,50
+35,Male,33,Academic & Research,Temporary / Other,Under 12 years,4,26,3.6,4.75,1,21,6,20,48
+130,Male,45,Academic & Research,Temporary / Other,Under 12 years,2,19,2.2,2.5,1,12,12,17,54
+336,Male,56,Academic & Research,Temporary / Other,Under 12 years,3,26,5.4,4.0,1,18,4,24,51
+38,Female,34,Academic & Research,Temporary / Other,Under 12 years,3,19,3.6,5.0,1,17,3,18,59
+54,Male,36,Academic & Research,Temporary / Other,Under 12 years,2,28,4.8,4.75,1,24,4,21,63
+121,Male,44,Academic & Research,Temporary / Other,Under 12 years,6,26,4.8,2.5,1,23,8,30,67
+23,Female,31,Academic & Research,Temporary / Other,Under 12 years,6,25,3.4,1.25,1,11,4,30,74
+43,Male,34,Academic & Research,Temporary / Other,Under 12 years,6,27,5.0,4.25,1,16,3,26,49
+2,Female,23,Academic & Research,Temporary / Other,Under 12 years,6,33,5.6,5.0,1,16,4,21,47
+1,Female,23,Academic & Research,Temporary / Other,Under 12 years,1,23,2.4,2.25,1,12,6,29,73
+27,Female,32,Academic & Research,Temporary / Other,Under 12 years,2,32,5.2,2.5,1,23,4,18,62
+37,Female,33,Academic & Research,Temporary / Other,Under 12 years,6,24,5.2,2.75,1,15,5,25,54
+14,Male,28,Academic & Research,Temporary / Other,Under 12 years,6,13,3.0,4.75,1,11,8,37,46
+427,Female,62,Academic & Research,Temporary / Other,Under 12 years,6,24,3.8,2.5,1,21,10,29,46
+187,Male,49,Academic & Research,Temporary / Other,Under 12 years,6,25,6.0,4.5,1,25,3,17,23
+82,Female,40,Academic & Research,Temporary / Other,Under 12 years,6,22,3.8,2.75,1,13,8,23,76
+11,Female,28,Academic & Research,Temporary / Other,Under 12 years,2,17,5.8,1.75,1,9,5,30,58
+93,Male,42,Academic & Research,Temporary / Other,Under 12 years,4,27,3.8,3.0,1,34,3,40,20
+178,Male,48,Academic & Research,Temporary / Other,Under 12 years,6,21,6.0,4.0,1,15,4,30,38
+96,Female,43,Academic & Research,Temporary / Other,Under 12 years,0,17,1.0,0.75,0,9,9,29,68
+431,Male,62,Academic & Research,Temporary / Other,Under 12 years,4,14,1.2,0.25,0,10,11,37,64
+78,Female,39,Academic & Research,Temporary / Other,Under 12 years,4,18,1.4,0.5,0,10,8,31,68
+3,Female,25,Academic & Research,Temporary / Other,Under 12 years,2,15,1.8,0.0,0,7,12,38,104
+15,Male,29,Academic & Research,Temporary / Other,Under 12 years,0,13,0.6,0.0,0,7,12,33,94
+176,Female,48,Academic & Research,Temporary / Other,Under 12 years,2,13,0.6,0.0,0,8,15,37,86
+105,Female,43,Academic & Research,Temporary / Other,Under 12 years,1,11,0.0,0.0,0,8,7,38,71
+28,Female,32,Academic & Research,Temporary / Other,Under 12 years,0,12,0.0,0.0,0,7,12,28,96
+357,Male,57,Academic & Research,Temporary / Other,Under 12 years,2,8,0.4,0.0,0,9,12,30,85
+259,Female,53,Academic & Research,Temporary / Other,Under 12 years,0,5,0.6,0.0,0,8,5,40,66
+31,Female,33,Academic & Research,Temporary / Other,Under 12 years,0,18,0.6,0.0,0,5,11,31,75
+156,Male,46,Academic & Research,Temporary / Other,Under 12 years,1,6,1.2,0.0,0,8,6,33,87
+71,Male,38,Academic & Research,Temporary / Other,Under 12 years,1,6,1.8,0.5,0,6,5,40,75
+48,Female,35,Academic & Research,Temporary / Other,Under 12 years,6,9,1.8,0.5,0,8,11,38,84
+127,Female,45,Academic & Research,Temporary / Other,Under 12 years,0,6,0.4,0.75,0,7,13,40,56
+63,Female,37,Academic & Research,Temporary / Other,Under 12 years,6,28,6.0,0.5,0,24,6,27,61
+64,Female,37,Academic & Research,Temporary / Other,Under 12 years,6,22,3.6,0.5,0,11,7,26,68
+10,Female,26,Academic & Research,Temporary / Other,Under 12 years,1,15,3.6,1.0,0,7,7,25,67
+90,Female,41,Academic & Research,Temporary / Other,Under 12 years,0,20,4.4,0.0,0,2,4,36,47
+22,Male,31,Academic & Research,Temporary / Other,Under 12 years,3,24,3.2,1.0,0,6,5,29,77
+243,Female,52,Academic & Research,Temporary / Other,Under 12 years,4,22,2.8,0.0,0,13,4,35,65
+377,Male,58,Academic & Research,Temporary / Other,Under 12 years,2,19,3.8,0.0,0,12,5,33,77
+75,Male,39,Academic & Research,Temporary / Other,Under 12 years,2,13,0.8,3.25,0,8,7,30,73
+24,Female,31,Academic & Research,Temporary / Other,Under 12 years,3,18,1.6,2.25,0,20,12,32,72
+190,Female,49,Academic & Research,Temporary / Other,Under 12 years,4,14,1.4,3.5,0,8,10,30,66
+17,Female,30,Academic & Research,Temporary / Other,Under 12 years,6,12,1.0,1.25,0,9,7,30,82
+49,Male,35,Academic & Research,Temporary / Other,Under 12 years,4,12,2.0,1.5,0,11,7,30,83
+36,Male,33,Academic & Research,Temporary / Other,Under 12 years,0,5,1.8,1.25,0,7,9,30,67
+29,Male,32,Academic & Research,Temporary / Other,Under 12 years,0,11,1.6,1.5,0,8,9,32,90
+84,Male,41,Academic & Research,Temporary / Other,Under 12 years,0,5,1.8,2.25,0,6,9,31,70
+311,Male,55,Academic & Research,Temporary / Other,Under 12 years,0,8,0.8,2.5,0,7,12,35,80
+310,Male,55,Academic & Research,Temporary / Other,Under 12 years,5,9,1.0,2.5,0,9,8,28,57
+224,Female,51,Academic & Research,Temporary / Other,Under 12 years,6,25,1.6,3.0,0,20,7,36,83
+109,Female,44,Academic & Research,Temporary / Other,Under 12 years,4,23,3.6,4.25,0,18,6,26,52
+228,Male,52,Academic & Research,Temporary / Other,Under 12 years,6,16,2.6,1.5,0,14,6,30,77
+4,Male,25,Academic & Research,Temporary / Other,Under 12 years,1,31,3.8,4.25,0,16,8,15,81
+239,Male,52,Academic & Research,Temporary / Other,Under 12 years,1,23,5.6,2.0,0,10,3,31,73
+13,Female,28,Academic & Research,Temporary / Other,Under 12 years,6,20,4.0,3.25,0,20,6,28,65
+21,Female,30,Academic & Research,Temporary / Other,Under 12 years,2,33,5.0,5.5,0,29,9,27,75
+128,Female,45,Academic & Research,Temporary / Other,Under 12 years,6,15,3.6,1.75,0,12,8,23,64
+30,Female,32,Academic & Research,Temporary / Other,Under 12 years,6,13,3.8,1.75,0,11,3,40,97
+20,Male,30,Academic & Research,Temporary / Other,Under 12 years,4,12,6.0,2.5,0,15,7,32,30
+99,Male,43,Academic & Research,Temporary / Other,Under 12 years,0,28,3.8,1.25,0,20,5,31,48
+6,Male,26,Academic & Research,Temporary / Other,Under 12 years,6,28,3.0,1.75,0,8,6,33,69
+44,Female,34,Academic & Research,Temporary / Other,Under 12 years,6,30,5.0,1.75,0,15,9,25,61
+57,Male,36,Academic & Research,Temporary / Other,Under 12 years,6,22,2.6,3.25,0,15,6,31,67
+19,Female,30,Academic & Research,Temporary / Other,Under 12 years,0,26,3.6,4.0,0,21,5,21,55
+16,Male,29,Academic & Research,Temporary / Other,Under 12 years,3,18,3.2,1.5,0,12,5,37,73
+5,Male,26,Academic & Research,Temporary / Other,Under 12 years,6,17,4.8,3.75,0,13,6,31,67
+45,Female,35,Academic & Research,Temporary / Other,Under 12 years,0,14,2.2,1.75,0,7,10,27,84
+92,Female,42,Academic & Research,Temporary / Other,Under 12 years,6,24,4.8,5.0,0,17,4,38,85
+244,Female,52,Academic & Research,Temporary / Other,Under 12 years,4,26,4.8,1.75,0,15,6,32,58
+158,Female,46,Academic & Research,Temporary / Other,Under 12 years,0,22,4.2,2.25,0,14,10,26,62
+83,Female,41,Academic & Research,Temporary / Other,Under 12 years,4,22,5.4,5.0,0,23,9,30,59
+46,Female,35,Administrative & Service,Temporary / Other,Under 12 years,6,25,2.0,0.0,0,8,9,27,82
+80,Female,40,Administrative & Service,Temporary / Other,Under 12 years,0,16,0.2,3.75,0,13,15,37,62
+34,Female,33,Administrative & Service,Temporary / Other,Under 12 years,6,19,1.8,1.75,0,14,12,17,64
+171,Male,48,Administrative & Service,Temporary / Other,Under 12 years,4,17,1.2,1.25,0,16,13,28,84
+74,Male,39,Administrative & Service,Temporary / Other,Under 12 years,6,18,0.8,2.0,0,9,12,29,75
+172,Female,48,Administrative & Service,Temporary / Other,Under 12 years,6,33,5.6,4.75,1,32,6,8,65
+220,Female,51,Administrative & Service,Temporary / Other,Under 12 years,3,21,3.0,4.25,1,17,11,26,46
+199,Male,50,Administrative & Service,Temporary / Other,Under 12 years,3,19,5.8,4.5,1,9,8,28,60
+39,Male,34,Administrative & Service,Temporary / Other,Under 12 years,1,34,5.2,3.25,1,30,9,30,53
+248,Male,52,Administrative & Service,Temporary / Other,Under 12 years,6,32,4.4,6.0,1,12,6,16,49
+25,Female,32,Administrative & Service,Temporary / Other,Under 12 years,0,21,3.2,1.5,1,10,12,30,91
+356,Female,57,Administrative & Service,Temporary / Other,Under 12 years,6,22,2.4,2.75,1,14,6,40,69
+150,Female,46,Administrative & Service,Temporary / Other,Under 12 years,4,27,2.2,2.25,1,8,12,25,49
+55,Female,36,Administrative & Service,Temporary / Other,Under 12 years,1,16,3.6,2.75,1,7,8,20,42
+369,Male,58,Administrative & Service,Temporary / Other,Under 12 years,6,20,4.6,4.25,1,12,13,22,60
+85,Female,41,Administrative & Service,Temporary / Other,Under 12 years,6,29,3.6,3.25,1,20,12,17,54
+61,Male,37,Administrative & Service,Temporary / Other,Under 12 years,2,26,3.8,3.25,1,22,9,24,41
+79,Female,40,Administrative & Service,Temporary / Other,Under 12 years,0,8,0.0,0.0,0,3,13,39,105
+209,Female,51,Administrative & Service,Temporary / Other,Under 12 years,1,23,0.0,0.0,0,10,14,30,82
+419,Female,61,Administrative & Service,Temporary / Other,Under 12 years,0,32,0.4,0.0,0,13,15,29,57
+286,Male,54,Administrative & Service,Temporary / Other,Under 12 years,2,11,2.0,1.0,0,10,7,30,66
+153,Male,46,Administrative & Service,Temporary / Other,Under 12 years,0,6,0.6,0.0,0,6,12,36,87
+40,Female,34,Administrative & Service,Temporary / Other,Under 12 years,3,9,0.8,0.0,0,6,12,33,92
+201,Male,50,Administrative & Service,Temporary / Other,Under 12 years,0,7,0.0,0.0,0,6,15,31,75
+163,Male,47,Administrative & Service,Temporary / Other,Under 12 years,2,9,0.6,0.0,0,7,14,29,92
+140,Female,45,Administrative & Service,Temporary / Other,Under 12 years,0,18,0.8,0.0,0,11,12,34,62
+120,Male,44,Administrative & Service,Temporary / Other,Under 12 years,2,12,0.0,0.0,0,8,12,36,76
+26,Male,32,Administrative & Service,Temporary / Other,Under 12 years,0,0,0.2,0.0,0,5,14,36,83
+142,Female,45,Administrative & Service,Temporary / Other,Under 12 years,4,11,0.8,0.0,0,5,8,30,89
+400,Male,59,Administrative & Service,Temporary / Other,Under 12 years,3,11,0.6,0.5,0,6,11,28,60
+223,Male,51,Administrative & Service,Temporary / Other,Under 12 years,0,2,0.6,0.0,0,4,11,39,81
+42,Male,34,Administrative & Service,Temporary / Other,Under 12 years,0,11,0.8,0.0,0,6,15,34,73
+81,Male,40,Administrative & Service,Temporary / Other,Under 12 years,4,15,1.2,0.0,0,10,11,36,83
+196,Female,50,Administrative & Service,Temporary / Other,Under 12 years,0,26,0.6,0.5,0,15,8,35,74
+94,Male,42,Administrative & Service,Temporary / Other,Under 12 years,6,14,1.6,0.5,0,8,11,40,95
+141,Male,45,Administrative & Service,Temporary / Other,Under 12 years,0,2,0.0,0.0,0,6,15,36,73
+329,Female,56,Administrative & Service,Temporary / Other,Under 12 years,5,3,0.0,0.0,0,3,15,35,91
+76,Female,39,Administrative & Service,Temporary / Other,Under 12 years,0,5,0.2,0.0,0,5,14,39,85
+339,Female,56,Administrative & Service,Temporary / Other,Under 12 years,0,12,0.2,0.0,0,9,15,39,85
+95,Female,43,Administrative & Service,Temporary / Other,Under 12 years,0,2,0.4,0.0,0,6,15,40,96
+363,Female,57,Administrative & Service,Temporary / Other,Under 12 years,0,7,0.4,0.0,0,8,10,37,97
+8,Female,26,Administrative & Service,Temporary / Other,Under 12 years,3,13,0.4,0.0,0,6,11,28,81
+87,Female,41,Administrative & Service,Temporary / Other,Under 12 years,2,14,0.6,0.0,0,6,6,24,92
+448,Male,65,Administrative & Service,Temporary / Other,Under 12 years,3,12,0.8,0.0,0,8,12,36,90
+124,Female,44,Administrative & Service,Temporary / Other,Under 12 years,3,10,1.0,0.0,0,8,11,32,89
+359,Male,57,Administrative & Service,Temporary / Other,Under 12 years,0,4,0.6,0.25,0,8,12,28,66
+267,Male,53,Administrative & Service,Temporary / Other,Under 12 years,6,17,0.8,0.25,0,11,11,32,95
+65,Female,37,Administrative & Service,Temporary / Other,Under 12 years,2,18,1.2,0.25,0,9,5,26,78
+381,Female,58,Administrative & Service,Temporary / Other,Under 12 years,6,18,0.8,0.5,0,11,12,30,70
+252,Female,53,Administrative & Service,Temporary / Other,Under 12 years,0,8,1.4,0.5,0,6,6,40,84
+151,Male,46,Administrative & Service,Temporary / Other,Under 12 years,6,18,1.2,1.0,0,11,13,25,87
+170,Female,48,Administrative & Service,Temporary / Other,Under 12 years,1,25,2.4,0.0,0,16,11,29,88
+330,Male,56,Administrative & Service,Temporary / Other,Under 12 years,2,11,2.2,1.0,0,11,9,24,74
+77,Female,39,Administrative & Service,Temporary / Other,Under 12 years,4,17,0.8,1.5,0,17,11,24,91
+185,Female,49,Administrative & Service,Temporary / Other,Under 12 years,6,13,1.2,2.0,0,10,10,30,68
+349,Male,57,Administrative & Service,Temporary / Other,Under 12 years,0,17,0.4,4.5,0,6,15,33,62
+97,Male,43,Administrative & Service,Temporary / Other,Under 12 years,3,13,0.0,1.5,0,7,12,29,78
+108,Female,44,Administrative & Service,Temporary / Other,Under 12 years,2,19,2.0,1.5,0,8,13,36,89
+56,Female,36,Administrative & Service,Temporary / Other,Under 12 years,1,20,1.6,5.0,0,12,15,24,90
+122,Male,44,Administrative & Service,Temporary / Other,Under 12 years,1,18,4.4,4.5,0,11,11,33,45
+394,Female,59,Administrative & Service,Temporary / Other,Under 12 years,4,30,6.0,2.0,0,15,5,32,52
+188,Female,49,Administrative & Service,Temporary / Other,Under 12 years,2,29,2.8,3.25,0,25,13,31,39
+240,Female,52,Administrative & Service,Temporary / Other,Under 12 years,6,23,3.8,3.25,0,18,6,33,75
+231,Female,52,Administrative & Service,Temporary / Other,Under 12 years,2,31,5.4,3.5,0,21,3,28,50
+229,Female,52,Administrative & Service,Temporary / Other,Under 12 years,6,15,3.2,3.25,0,10,11,27,55
+313,Female,55,Academic & Research,Permanent,12+ years,4,17,1.4,0.5,0,12,7,25,79
+456,Female,69,Academic & Research,Permanent,12+ years,0,16,1.2,0.75,0,10,8,34,30
+211,Male,51,Academic & Research,Permanent,12+ years,3,9,0.8,0.75,0,13,8,29,86
+287,Male,54,Academic & Research,Permanent,12+ years,0,15,1.6,1.0,0,11,9,30,88
+216,Male,51,Academic & Research,Permanent,12+ years,2,17,1.2,0.0,0,12,11,24,70
+331,Female,56,Academic & Research,Permanent,12+ years,4,12,2.0,1.0,0,10,11,31,79
+374,Male,58,Academic & Research,Permanent,12+ years,6,17,2.4,1.0,0,12,4,28,42
+458,Female,70,Academic & Research,Permanent,12+ years,6,25,4.4,1.0,0,26,4,21,43
+424,Female,61,Academic & Research,Permanent,12+ years,0,15,2.4,1.0,0,9,7,27,61
+452,Male,66,Academic & Research,Permanent,12+ years,6,25,4.2,0.25,0,18,4,26,74
+102,Female,43,Academic & Research,Permanent,12+ years,6,27,5.6,0.5,0,21,3,29,101
+200,Male,50,Academic & Research,Permanent,12+ years,6,22,1.8,2.0,0,24,11,26,67
+403,Female,60,Academic & Research,Permanent,12+ years,2,29,2.0,2.5,0,19,9,23,86
+137,Male,45,Academic & Research,Permanent,12+ years,5,24,1.2,6.0,0,3,15,20,27
+238,Male,52,Academic & Research,Permanent,12+ years,2,12,1.2,3.5,0,12,7,23,84
+319,Male,55,Academic & Research,Permanent,12+ years,2,14,1.0,3.0,0,10,9,28,80
+327,Male,56,Academic & Research,Permanent,12+ years,3,15,1.4,2.5,0,12,6,33,70
+219,Female,51,Academic & Research,Permanent,12+ years,0,18,1.2,2.25,0,9,5,32,86
+389,Male,59,Academic & Research,Permanent,12+ years,4,10,1.6,2.5,0,10,14,30,70
+437,Male,63,Academic & Research,Permanent,12+ years,6,10,0.8,2.75,0,12,6,31,71
+218,Female,51,Academic & Research,Permanent,12+ years,6,28,0.8,4.5,0,13,10,17,75
+353,Male,57,Academic & Research,Permanent,12+ years,1,14,1.8,2.0,0,13,8,28,64
+417,Male,61,Academic & Research,Permanent,12+ years,2,8,1.0,3.5,0,12,10,29,71
+253,Female,53,Academic & Research,Permanent,12+ years,2,31,6.0,5.25,1,25,5,11,55
+284,Male,54,Academic & Research,Permanent,12+ years,6,31,5.2,3.75,1,28,4,10,48
+182,Male,49,Academic & Research,Permanent,12+ years,6,26,5.0,4.75,1,22,5,18,43
+145,Male,45,Academic & Research,Permanent,12+ years,4,22,3.4,2.5,1,10,4,12,52
+134,Male,45,Academic & Research,Permanent,12+ years,6,34,6.0,5.25,1,27,3,22,61
+302,Male,55,Academic & Research,Permanent,12+ years,6,39,5.8,5.75,1,34,4,17,39
+258,Male,53,Academic & Research,Permanent,12+ years,6,32,6.0,6.0,1,36,3,5,27
+217,Female,51,Academic & Research,Permanent,12+ years,6,21,5.0,3.5,1,25,8,14,67
+411,Male,60,Academic & Research,Permanent,12+ years,6,34,5.4,4.0,1,28,4,18,42
+266,Female,53,Academic & Research,Permanent,12+ years,6,32,5.2,4.5,1,35,10,2,80
+347,Female,57,Academic & Research,Permanent,12+ years,6,13,3.6,6.0,1,11,8,23,46
+206,Female,51,Academic & Research,Permanent,12+ years,6,24,4.4,3.0,1,18,11,28,70
+450,Female,65,Academic & Research,Permanent,12+ years,3,20,2.8,3.5,1,13,6,21,54
+86,Male,41,Academic & Research,Permanent,12+ years,3,22,4.0,4.5,1,22,6,16,34
+164,Male,47,Academic & Research,Permanent,12+ years,6,19,2.8,2.75,1,16,7,19,81
+210,Female,51,Academic & Research,Permanent,12+ years,6,25,3.0,5.0,1,17,7,19,63
+285,Male,54,Academic & Research,Permanent,12+ years,6,28,5.4,5.5,1,27,4,18,75
+352,Female,57,Academic & Research,Permanent,12+ years,6,27,4.2,3.75,1,22,8,13,82
+380,Male,58,Academic & Research,Permanent,12+ years,6,21,3.6,4.0,1,18,12,27,64
+237,Female,52,Academic & Research,Permanent,12+ years,4,19,3.6,2.5,1,9,7,17,78
+152,Female,46,Academic & Research,Permanent,12+ years,6,33,5.0,2.5,1,24,3,21,71
+351,Female,57,Academic & Research,Permanent,12+ years,6,26,2.2,2.0,1,13,3,40,43
+294,Male,54,Academic & Research,Permanent,12+ years,6,27,2.2,3.0,1,23,13,18,75
+116,Male,44,Academic & Research,Permanent,12+ years,6,31,5.4,4.5,1,23,6,17,47
+261,Male,53,Academic & Research,Permanent,12+ years,6,22,3.2,3.0,1,15,9,21,77
+262,Male,53,Academic & Research,Permanent,12+ years,5,25,4.2,3.25,1,12,6,22,93
+435,Female,63,Academic & Research,Permanent,12+ years,6,18,5.4,5.25,1,16,7,34,42
+321,Female,56,Academic & Research,Permanent,12+ years,2,27,6.0,5.5,1,23,6,28,55
+354,Male,57,Academic & Research,Permanent,12+ years,2,21,2.2,2.0,1,15,9,19,68
+384,Male,59,Academic & Research,Permanent,12+ years,6,20,3.2,3.5,1,15,5,22,53
+118,Female,44,Academic & Research,Permanent,12+ years,5,27,4.2,4.0,1,16,3,30,55
+333,Female,56,Academic & Research,Permanent,12+ years,6,23,4.2,2.25,1,16,7,27,72
+179,Male,49,Academic & Research,Permanent,12+ years,0,13,2.6,4.0,1,8,8,25,80
+385,Male,59,Academic & Research,Permanent,12+ years,5,20,4.4,4.75,1,19,8,21,63
+104,Female,43,Academic & Research,Permanent,12+ years,2,21,4.2,2.5,1,12,7,24,57
+297,Female,54,Academic & Research,Permanent,12+ years,4,23,3.8,3.0,1,12,7,12,62
+288,Male,54,Academic & Research,Permanent,12+ years,1,10,3.0,3.25,1,11,7,30,66
+413,Female,60,Academic & Research,Permanent,12+ years,6,20,4.4,4.25,1,13,10,16,67
+393,Female,59,Academic & Research,Permanent,12+ years,6,19,4.8,4.5,1,17,6,21,62
+301,Male,55,Academic & Research,Permanent,12+ years,3,24,5.4,4.75,1,23,6,20,78
+334,Female,56,Academic & Research,Permanent,12+ years,6,32,6.0,5.0,1,24,5,27,66
+290,Female,54,Academic & Research,Permanent,12+ years,4,25,3.0,5.5,1,18,10,18,75
+114,Female,44,Academic & Research,Permanent,12+ years,6,32,6.0,5.5,1,27,4,14,29
+186,Male,49,Academic & Research,Permanent,12+ years,1,27,1.0,0.25,0,8,5,32,88
+292,Male,54,Academic & Research,Permanent,12+ years,4,18,1.0,0.5,0,10,10,28,45
+325,Male,56,Academic & Research,Permanent,12+ years,2,4,0.6,0.0,0,7,6,33,62
+404,Male,60,Academic & Research,Permanent,12+ years,1,20,1.4,0.25,0,15,5,33,98
+70,Male,38,Academic & Research,Permanent,12+ years,0,14,1.6,1.0,0,10,7,30,82
+340,Female,56,Academic & Research,Permanent,12+ years,1,14,2.0,1.0,0,7,9,27,80
+412,Male,60,Academic & Research,Permanent,12+ years,2,5,0.4,0.25,0,7,15,32,80
+433,Female,62,Academic & Research,Permanent,12+ years,6,17,1.6,0.5,0,12,9,32,79
+364,Male,57,Academic & Research,Permanent,12+ years,0,7,0.4,0.0,0,8,9,29,89
+215,Female,51,Academic & Research,Permanent,12+ years,0,3,0.2,0.5,0,4,13,31,83
+315,Female,55,Academic & Research,Permanent,12+ years,1,5,1.4,0.0,0,8,8,36,85
+360,Male,57,Academic & Research,Permanent,12+ years,6,17,2.0,0.0,0,19,7,32,73
+443,Female,63,Academic & Research,Permanent,12+ years,3,16,0.6,0.5,0,11,8,27,66
+375,Male,58,Academic & Research,Permanent,12+ years,0,8,1.4,0.0,0,8,6,34,61
+138,Male,45,Academic & Research,Permanent,12+ years,0,13,0.6,0.25,0,8,10,32,85
+407,Male,60,Academic & Research,Permanent,12+ years,0,7,0.2,0.5,0,9,6,38,96
+309,Male,55,Academic & Research,Permanent,12+ years,0,12,1.0,0.75,0,9,10,26,81
+213,Male,51,Academic & Research,Permanent,12+ years,0,10,0.0,0.0,0,6,14,36,82
+454,Male,67,Academic & Research,Permanent,12+ years,0,5,0.2,0.0,0,9,10,28,70
+379,Female,58,Academic & Research,Permanent,12+ years,0,2,0.4,0.0,0,6,11,40,104
+129,Male,45,Academic & Research,Permanent,12+ years,0,7,0.4,0.0,0,6,12,39,85
+383,Female,58,Academic & Research,Permanent,12+ years,0,17,0.4,0.0,0,10,7,34,91
+257,Male,53,Academic & Research,Permanent,12+ years,1,13,0.8,0.0,0,10,7,33,91
+414,Female,60,Academic & Research,Permanent,12+ years,2,13,1.0,0.0,0,9,12,27,88
+455,Male,69,Academic & Research,Permanent,12+ years,1,7,1.2,0.0,0,6,11,36,65
+293,Male,54,Academic & Research,Permanent,12+ years,4,15,1.4,0.0,0,13,8,38,88
+277,Female,54,Academic & Research,Permanent,12+ years,4,9,1.6,0.0,0,8,6,28,85
+282,Female,54,Academic & Research,Permanent,12+ years,1,7,0.4,0.25,0,9,8,38,95
+279,Male,54,Academic & Research,Permanent,12+ years,3,3,0.6,0.25,0,5,8,36,95
+387,Male,59,Academic & Research,Permanent,12+ years,1,5,1.4,0.25,0,6,8,36,76
+107,Female,44,Academic & Research,Permanent,12+ years,0,17,1.2,0.5,0,8,7,35,96
+408,Male,60,Academic & Research,Permanent,12+ years,3,2,0.4,0.75,0,9,7,31,86
+306,Female,55,Academic & Research,Permanent,12+ years,0,0,0.2,1.0,0,7,11,40,92
+376,Female,58,Academic & Research,Permanent,12+ years,2,10,0.6,1.0,0,7,10,30,77
+335,Female,56,Academic & Research,Permanent,12+ years,4,10,1.4,1.0,0,11,8,30,83
+320,Male,55,Academic & Research,Permanent,12+ years,4,8,2.8,0.75,0,11,8,21,89
+423,Female,61,Academic & Research,Permanent,12+ years,4,23,2.2,1.0,0,11,10,30,87
+98,Male,43,Academic & Research,Permanent,12+ years,2,13,2.2,0.0,0,11,7,27,84
+214,Female,51,Academic & Research,Permanent,12+ years,6,36,5.0,0.75,0,21,4,31,73
+139,Female,45,Academic & Research,Permanent,12+ years,0,24,2.4,0.5,0,11,9,32,69
+233,Male,52,Academic & Research,Permanent,12+ years,5,12,1.8,2.75,0,11,6,27,43
+370,Male,58,Academic & Research,Permanent,12+ years,4,12,0.6,1.25,0,7,4,34,98
+449,Male,65,Academic & Research,Permanent,12+ years,0,8,0.4,3.0,0,12,13,28,77
+434,Female,62,Academic & Research,Permanent,12+ years,6,8,1.2,1.25,0,8,11,34,84
+338,Male,56,Academic & Research,Permanent,12+ years,0,5,1.4,2.5,0,10,9,28,92
+308,Female,55,Academic & Research,Permanent,12+ years,3,16,1.4,2.5,0,10,10,28,77
+324,Male,56,Academic & Research,Permanent,12+ years,0,15,1.4,1.5,0,9,6,32,74
+392,Male,59,Academic & Research,Permanent,12+ years,0,2,0.6,2.5,0,6,5,40,76
+453,Male,67,Academic & Research,Permanent,12+ years,2,10,2.0,3.0,0,9,7,36,92
+260,Male,53,Academic & Research,Permanent,12+ years,3,15,1.4,3.5,0,11,8,32,73
+457,Male,69,Academic & Research,Permanent,12+ years,3,10,2.0,3.75,0,9,10,39,57
+346,Male,57,Academic & Research,Permanent,12+ years,3,15,3.4,2.75,0,11,6,25,73
+275,Male,54,Academic & Research,Permanent,12+ years,4,24,4.6,5.0,0,17,9,23,90
+396,Female,59,Academic & Research,Permanent,12+ years,6,27,5.4,5.25,0,13,11,24,42
+143,Female,45,Academic & Research,Permanent,12+ years,0,23,2.4,1.5,0,11,4,18,86
+283,Male,54,Academic & Research,Permanent,12+ years,2,11,2.2,2.75,0,9,3,26,60
+395,Female,59,Academic & Research,Permanent,12+ years,4,33,5.0,3.5,0,20,5,25,64
+289,Female,54,Academic & Research,Permanent,12+ years,1,26,4.8,3.75,0,11,6,28,50
+208,Male,51,Academic & Research,Permanent,12+ years,6,26,3.4,5.5,0,16,12,28,79
+438,Male,63,Academic & Research,Permanent,12+ years,6,22,4.0,5.5,0,26,8,32,52
+317,Male,55,Academic & Research,Permanent,12+ years,1,21,4.0,2.75,0,12,9,28,79
+101,Female,43,Academic & Research,Permanent,12+ years,4,35,5.6,3.5,0,24,3,33,58
+429,Female,62,Academic & Research,Permanent,12+ years,6,21,2.8,3.0,0,15,8,25,94
+177,Female,48,Academic & Research,Permanent,12+ years,6,30,6.0,5.5,0,24,3,17,46
+226,Female,51,Academic & Research,Permanent,12+ years,4,28,4.6,2.5,0,23,5,28,80
+235,Female,52,Academic & Research,Permanent,12+ years,6,27,4.2,3.25,0,25,4,35,69
+205,Female,50,Academic & Research,Permanent,12+ years,2,30,5.6,3.75,0,22,5,29,59
+373,Male,58,Academic & Research,Permanent,12+ years,1,25,4.2,4.25,0,11,5,37,65
+278,Male,54,Academic & Research,Permanent,12+ years,3,20,4.4,1.75,0,15,3,31,60
+312,Male,55,Academic & Research,Permanent,12+ years,6,9,3.8,2.0,0,7,9,26,50
+189,Male,49,Academic & Research,Permanent,12+ years,4,22,5.8,5.25,0,19,7,33,58
+296,Female,54,Academic & Research,Permanent,12+ years,6,22,5.0,6.0,0,19,4,21,53
+147,Female,45,Academic & Research,Permanent,12+ years,6,13,2.2,1.75,0,9,9,29,78
+89,Female,41,Academic & Research,Permanent,12+ years,2,15,4.8,2.25,0,9,3,40,74
+358,Male,57,Administrative & Service,Permanent,12+ years,6,18,1.0,1.0,0,12,8,29,64
+362,Female,57,Administrative & Service,Permanent,12+ years,4,19,0.6,1.0,0,13,11,26,67
+276,Female,54,Administrative & Service,Permanent,12+ years,1,16,1.6,0.5,0,9,7,21,87
+406,Female,60,Administrative & Service,Permanent,12+ years,5,22,1.0,1.0,0,12,12,28,68
+303,Male,55,Administrative & Service,Permanent,12+ years,1,13,2.0,0.75,0,10,7,29,72
+264,Male,53,Administrative & Service,Permanent,12+ years,0,16,3.0,0.5,0,10,6,23,44
+405,Female,60,Administrative & Service,Permanent,12+ years,6,27,1.0,3.0,0,10,12,24,55
+203,Male,50,Administrative & Service,Permanent,12+ years,6,10,1.6,4.25,0,13,14,18,47
+318,Female,55,Administrative & Service,Permanent,12+ years,5,20,1.0,5.0,0,16,11,30,40
+168,Female,48,Administrative & Service,Permanent,12+ years,2,13,0.8,1.5,0,15,12,29,69
+72,Female,39,Administrative & Service,Permanent,12+ years,0,26,1.6,1.5,0,9,11,27,78
+119,Male,44,Administrative & Service,Permanent,12+ years,0,16,1.4,4.25,0,10,13,30,79
+300,Male,55,Administrative & Service,Permanent,12+ years,5,11,5.8,1.5,1,13,9,20,29
+212,Female,51,Administrative & Service,Permanent,12+ years,6,28,5.4,5.5,1,25,10,27,36
+241,Male,52,Administrative & Service,Permanent,12+ years,6,25,3.6,4.5,1,16,8,18,52
+180,Male,49,Administrative & Service,Permanent,12+ years,6,23,3.2,3.25,1,17,6,24,44
+197,Male,50,Administrative & Service,Permanent,12+ years,6,24,5.4,4.5,1,26,12,14,74
+181,Male,49,Administrative & Service,Permanent,12+ years,6,26,5.0,4.75,1,24,11,22,62
+307,Female,55,Administrative & Service,Permanent,12+ years,0,26,2.4,2.25,1,13,10,21,65
+269,Male,54,Administrative & Service,Permanent,12+ years,6,27,4.0,3.0,1,18,7,17,84
+439,Male,63,Administrative & Service,Permanent,12+ years,5,20,3.6,4.25,1,11,4,22,90
+222,Female,51,Administrative & Service,Permanent,12+ years,6,20,2.2,3.0,1,12,6,23,74
+195,Male,50,Administrative & Service,Permanent,12+ years,6,26,3.6,3.75,1,21,7,28,64
+436,Female,63,Administrative & Service,Permanent,12+ years,6,28,5.0,5.5,1,23,11,10,52
+247,Male,52,Administrative & Service,Permanent,12+ years,6,14,2.2,3.0,1,11,7,28,51
+323,Female,56,Administrative & Service,Permanent,12+ years,5,31,4.4,5.0,1,17,3,22,70
+386,Female,59,Administrative & Service,Permanent,12+ years,2,15,5.0,4.0,1,18,3,21,93
+281,Male,54,Administrative & Service,Permanent,12+ years,6,17,4.8,4.75,1,8,13,40,39
+420,Female,61,Administrative & Service,Permanent,12+ years,6,18,5.0,6.0,1,19,6,30,44
+251,Male,53,Administrative & Service,Permanent,12+ years,6,24,3.4,2.25,1,13,9,27,77
+207,Male,51,Administrative & Service,Permanent,12+ years,6,23,3.4,2.25,1,13,12,26,79
+416,Female,60,Administrative & Service,Permanent,12+ years,4,18,3.8,2.25,1,12,10,25,54
+355,Male,57,Administrative & Service,Permanent,12+ years,6,30,5.2,2.5,1,22,5,22,76
+280,Male,54,Administrative & Service,Permanent,12+ years,6,28,4.4,3.75,1,22,6,28,39
+174,Male,48,Administrative & Service,Permanent,12+ years,6,31,5.2,3.75,1,35,8,14,90
+444,Male,63,Administrative & Service,Permanent,12+ years,1,24,3.4,4.0,1,16,6,23,55
+272,Female,54,Administrative & Service,Permanent,12+ years,0,10,0.4,0.25,0,8,7,32,98
+295,Male,54,Administrative & Service,Permanent,12+ years,2,12,0.8,0.75,0,11,14,29,73
+399,Female,59,Administrative & Service,Permanent,12+ years,6,18,0.8,1.0,0,12,12,27,84
+274,Female,54,Administrative & Service,Permanent,12+ years,4,10,0.6,0.0,0,9,9,19,86
+265,Male,53,Administrative & Service,Permanent,12+ years,1,12,1.4,0.0,0,13,11,19,82
+368,Female,58,Administrative & Service,Permanent,12+ years,4,4,0.4,1.0,0,8,11,27,88
+115,Female,44,Administrative & Service,Permanent,12+ years,1,5,1.4,0.0,0,7,9,37,92
+245,Female,52,Administrative & Service,Permanent,12+ years,1,12,2.0,0.25,0,11,9,19,95
+397,Male,59,Administrative & Service,Permanent,12+ years,2,3,1.0,0.0,0,8,11,34,79
+426,Male,61,Administrative & Service,Permanent,12+ years,6,18,0.6,0.25,0,12,11,18,96
+451,Female,65,Administrative & Service,Permanent,12+ years,6,18,1.2,1.0,0,12,15,39,85
+367,Female,58,Administrative & Service,Permanent,12+ years,0,6,0.0,0.0,0,5,14,32,86
+255,Male,53,Administrative & Service,Permanent,12+ years,4,13,0.0,0.75,0,6,6,35,92
+256,Male,53,Administrative & Service,Permanent,12+ years,0,0,0.0,0.0,0,1,9,40,59
+365,Male,58,Administrative & Service,Permanent,12+ years,0,4,0.0,0.0,0,2,15,40,101
+305,Male,55,Administrative & Service,Permanent,12+ years,2,11,0.2,0.0,0,6,10,30,71
+446,Male,64,Administrative & Service,Permanent,12+ years,0,15,0.6,0.0,0,10,6,37,93
+161,Female,47,Administrative & Service,Permanent,12+ years,0,14,0.8,0.0,0,12,14,29,75
+344,Male,57,Administrative & Service,Permanent,12+ years,0,8,1.0,0.0,0,6,12,32,93
+350,Female,57,Administrative & Service,Permanent,12+ years,0,10,1.2,0.0,0,12,11,24,81
+232,Female,52,Administrative & Service,Permanent,12+ years,0,20,1.4,0.0,0,9,11,25,94
+227,Female,51,Administrative & Service,Permanent,12+ years,4,25,1.4,0.0,0,10,11,25,84
+372,Female,58,Administrative & Service,Permanent,12+ years,1,18,1.6,0.0,0,12,10,29,77
+271,Female,54,Administrative & Service,Permanent,12+ years,2,18,0.4,0.25,0,11,10,25,82
+270,Male,54,Administrative & Service,Permanent,12+ years,0,10,0.8,0.5,0,9,7,30,95
+111,Female,44,Administrative & Service,Permanent,12+ years,0,7,1.0,0.5,0,7,10,40,23
+348,Female,57,Administrative & Service,Permanent,12+ years,6,14,1.0,0.5,0,11,11,29,90
+304,Male,55,Administrative & Service,Permanent,12+ years,6,11,2.0,0.5,0,9,10,33,90
+428,Female,62,Administrative & Service,Permanent,12+ years,0,16,0.6,0.75,0,8,10,29,87
+332,Male,56,Administrative & Service,Permanent,12+ years,0,7,1.2,0.75,0,10,12,28,86
+225,Male,51,Administrative & Service,Permanent,12+ years,1,14,2.4,0.5,0,12,6,27,79
+268,Female,53,Administrative & Service,Permanent,12+ years,3,20,4.2,0.25,0,11,3,32,86
+194,Female,50,Administrative & Service,Permanent,12+ years,6,16,2.6,0.5,0,12,11,29,84
+366,Male,58,Administrative & Service,Permanent,12+ years,1,30,4.8,0.75,0,20,3,27,57
+342,Female,57,Administrative & Service,Permanent,12+ years,4,27,4.6,0.75,0,14,13,19,77
+409,Female,60,Administrative & Service,Permanent,12+ years,6,16,4.8,0.25,0,13,11,38,91
+291,Female,54,Administrative & Service,Permanent,12+ years,6,20,2.0,2.25,0,15,8,30,87
+328,Female,56,Administrative & Service,Permanent,12+ years,4,15,0.8,1.25,0,12,10,24,65
+415,Female,60,Administrative & Service,Permanent,12+ years,4,17,1.8,1.25,0,12,10,25,76
+154,Female,46,Administrative & Service,Permanent,12+ years,2,20,0.6,6.0,0,9,13,26,41
+447,Male,65,Administrative & Service,Permanent,12+ years,2,9,0.4,2.25,0,8,11,27,69
+445,Male,64,Administrative & Service,Permanent,12+ years,2,20,1.0,3.5,0,12,8,35,49
+169,Female,48,Administrative & Service,Permanent,12+ years,6,14,1.2,2.0,0,8,12,39,77
+401,Female,59,Administrative & Service,Permanent,12+ years,0,11,1.8,3.75,0,4,5,28,71
+441,Male,63,Administrative & Service,Permanent,12+ years,0,4,0.4,2.0,0,6,14,39,90
+422,Female,61,Administrative & Service,Permanent,12+ years,5,7,0.0,1.25,0,6,14,38,92
+184,Female,49,Administrative & Service,Permanent,12+ years,1,15,1.0,2.0,0,9,11,32,80
+322,Male,56,Administrative & Service,Permanent,12+ years,6,19,3.2,3.0,0,17,6,25,82
+167,Male,47,Administrative & Service,Permanent,12+ years,6,26,4.2,4.25,0,21,6,27,59
+398,Female,59,Administrative & Service,Permanent,12+ years,6,26,2.4,4.5,0,16,10,28,96
+337,Female,56,Administrative & Service,Permanent,12+ years,5,34,4.0,3.75,0,29,10,20,55
+382,Female,58,Administrative & Service,Permanent,12+ years,0,24,5.2,5.0,0,16,5,25,66
+314,Male,55,Administrative & Service,Permanent,12+ years,2,26,5.2,3.75,0,16,5,27,58
+173,Female,48,Administrative & Service,Permanent,12+ years,6,29,2.8,5.25,0,17,11,27,46
+144,Female,45,Administrative & Service,Permanent,12+ years,5,16,3.8,2.75,0,14,6,17,64
+440,Male,63,Administrative & Service,Permanent,12+ years,2,21,2.4,3.5,0,14,13,25,81
+410,Male,60,Administrative & Service,Permanent,12+ years,0,7,3.8,2.25,0,9,8,37,63
+242,Female,52,Administrative & Service,Permanent,12+ years,6,32,5.6,2.5,0,21,11,35,57
+254,Female,53,Administrative & Service,Permanent,12+ years,4,26,5.8,3.25,0,29,8,24,49
+402,Female,60,Administrative & Service,Permanent,12+ years,4,13,3.2,1.5,0,12,10,29,90
+100,Female,43,Academic & Research,Temporary / Other,12+ years,2,17,1.0,1.0,0,12,9,30,75
+418,Female,61,Academic & Research,Temporary / Other,12+ years,4,16,3.0,2.75,1,12,7,37,83
+371,Female,58,Academic & Research,Temporary / Other,12+ years,3,1,0.0,0.0,0,7,11,39,93
+204,Female,50,Academic & Research,Temporary / Other,12+ years,2,3,0.2,0.75,0,5,12,38,75
+132,Male,45,Academic & Research,Temporary / Other,12+ years,0,18,3.4,1.0,0,12,10,32,39
+343,Female,57,Academic & Research,Temporary / Other,12+ years,0,8,2.8,0.0,0,12,6,36,71
+432,Female,62,Academic & Research,Temporary / Other,12+ years,4,11,2.4,0.5,0,8,10,30,72
+160,Male,46,Academic & Research,Temporary / Other,12+ years,0,23,2.8,0.75,0,9,5,40,92
+425,Male,61,Academic & Research,Temporary / Other,12+ years,2,20,1.8,2.0,0,12,8,35,76
+88,Male,41,Academic & Research,Temporary / Other,12+ years,0,2,0.0,3.25,0,6,10,39,53
+430,Male,62,Academic & Research,Temporary / Other,12+ years,6,22,5.4,5.5,0,30,11,26,71
+390,Male,59,Administrative & Service,Temporary / Other,12+ years,6,11,0.8,0.5,0,13,12,23,89
+378,Female,58,Administrative & Service,Temporary / Other,12+ years,6,12,1.0,1.0,0,11,11,24,74
+388,Female,59,Administrative & Service,Temporary / Other,12+ years,2,20,1.6,2.0,0,10,10,26,64
+123,Female,44,Administrative & Service,Temporary / Other,12+ years,4,22,2.0,1.25,0,17,8,40,65
+249,Male,53,Administrative & Service,Temporary / Other,12+ years,2,17,0.6,2.0,0,15,9,30,50
+326,Female,56,Administrative & Service,Temporary / Other,12+ years,0,25,6.0,6.0,1,8,4,19,30
+125,Male,45,Administrative & Service,Temporary / Other,12+ years,6,26,6.0,6.0,1,15,13,25,51
+246,Female,52,Administrative & Service,Temporary / Other,12+ years,6,24,4.2,3.0,1,13,7,22,58
+198,Female,50,Administrative & Service,Temporary / Other,12+ years,3,23,4.2,5.0,1,17,7,26,81
+345,Female,57,Administrative & Service,Temporary / Other,12+ years,6,27,6.0,4.5,1,27,8,18,62
+202,Female,50,Administrative & Service,Temporary / Other,12+ years,6,33,6.0,6.0,1,18,8,24,40
+221,Female,51,Administrative & Service,Temporary / Other,12+ years,6,22,4.6,3.0,1,20,3,30,61
+183,Male,49,Administrative & Service,Temporary / Other,12+ years,1,15,5.2,4.0,1,15,6,35,50
+110,Female,44,Administrative & Service,Temporary / Other,12+ years,0,15,0.2,1.0,0,11,13,31,78
+62,Female,37,Administrative & Service,Temporary / Other,12+ years,2,7,0.6,0.0,0,2,13,40,89
+361,Female,57,Administrative & Service,Temporary / Other,12+ years,3,13,0.6,1.0,0,10,12,21,64
+273,Male,54,Administrative & Service,Temporary / Other,12+ years,6,11,0.8,0.25,0,9,10,29,89
+191,Male,50,Administrative & Service,Temporary / Other,12+ years,0,4,0.0,0.0,0,7,15,40,98
+175,Female,48,Administrative & Service,Temporary / Other,12+ years,0,3,0.2,0.25,0,7,14,27,95
+421,Female,61,Administrative & Service,Temporary / Other,12+ years,5,10,2.0,3.5,0,12,10,19,59
+165,Female,47,Administrative & Service,Temporary / Other,12+ years,2,3,1.2,1.5,0,7,11,34,63
+155,Male,46,Administrative & Service,Temporary / Other,12+ years,0,14,0.6,2.25,0,6,15,31,56
+341,Female,56,Administrative & Service,Temporary / Other,12+ years,0,22,2.0,1.25,0,12,10,27,60
+391,Male,59,Administrative & Service,Temporary / Other,12+ years,4,22,4.2,1.75,0,15,8,26,57
+112,Female,44,Administrative & Service,Temporary / Other,12+ years,1,20,3.0,3.5,0,12,13,26,76
+234,Female,52,Administrative & Service,Temporary / Other,12+ years,6,24,5.6,2.25,0,25,4,30,68
+250,Female,53,Administrative & Service,Temporary / Other,12+ years,1,16,2.6,2.75,0,8,6,31,48
+162,Male,47,Administrative & Service,Temporary / Other,12+ years,1,30,2.4,1.5,0,26,9,13,73
+149,Male,46,Administrative & Service,Temporary / Other,12+ years,2,9,2.6,2.5,0,6,7,37,49
